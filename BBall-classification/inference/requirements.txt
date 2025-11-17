@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision
+fastapi
+uvicorn[standard]
+numpy
+Pillow
+pytorchvideo
+fvcore
+iopath
+opencv-python-headless
+click
+bentoml==1.1.11

@@ -1,0 +1,469 @@
+[
+    {
+        "id": 2,
+        "annotations": [
+            {
+                "id": 4,
+                "completed_by": 1,
+                "result": [],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-04-21T11:15:36.325644Z",
+                "updated_at": "2025-09-05T20:00:48.292107Z",
+                "draft_created_at": null,
+                "lead_time": 15.079,
+                "prediction": {},
+                "result_count": 0,
+                "unique_id": "ba9224da-2f33-4f71-a10a-834adcd2c965",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 2,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "677816c7-Pick_and_Roll_1.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/677816c7-Pick_and_Roll_1.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-04-21T11:14:48.541299Z",
+        "updated_at": "2025-09-05T20:00:48.307421Z",
+        "inner_id": 1,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 3,
+        "annotations": [
+            {
+                "id": 14,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "DMB7vshzdy",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-09-05T20:00:59.237215Z",
+                "updated_at": "2025-09-05T20:00:59.237241Z",
+                "draft_created_at": "2025-06-09T15:25:50.661823Z",
+                "lead_time": 36.763999999999996,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "0eed40a8-51f0-446a-9b58-9792fb590912",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 3,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "a119b073-Pick_and_Roll_2.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/a119b073-Pick_and_Roll_2.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-04-30T12:24:37.452334Z",
+        "updated_at": "2025-09-05T20:00:59.258219Z",
+        "inner_id": 2,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 4,
+        "annotations": [
+            {
+                "id": 6,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "pkhdLD7bMP",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-04-30T12:25:26.668486Z",
+                "updated_at": "2025-04-30T12:25:26.668497Z",
+                "draft_created_at": null,
+                "lead_time": 4.034,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "dd5feafe-d104-4901-a83e-9f5a7c17444b",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 4,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "a7c3501c-Pick_and_Roll_3.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/a7c3501c-Pick_and_Roll_3.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-04-30T12:24:37.452387Z",
+        "updated_at": "2025-04-30T12:25:26.679192Z",
+        "inner_id": 3,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 5,
+        "annotations": [
+            {
+                "id": 7,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "PDvg_O1iNd",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-04-30T12:25:39.340063Z",
+                "updated_at": "2025-04-30T12:25:39.340079Z",
+                "draft_created_at": null,
+                "lead_time": 4.234,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "006ad3bc-875f-4a37-b2f6-b7cf7ffa81f5",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 5,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "10e2f146-Pick_and_Roll_4.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/10e2f146-Pick_and_Roll_4.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-04-30T12:24:37.452420Z",
+        "updated_at": "2025-04-30T12:25:39.356348Z",
+        "inner_id": 4,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 6,
+        "annotations": [
+            {
+                "id": 8,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "3BOgfdjWtZ",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-04-30T12:25:48.998090Z",
+                "updated_at": "2025-04-30T12:25:48.998125Z",
+                "draft_created_at": null,
+                "lead_time": 2.908,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "aff81b85-7722-41e8-828d-2427fe188b32",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 6,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "725ee558-Pick_and_Roll_5.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/725ee558-Pick_and_Roll_5.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-04-30T12:24:37.452451Z",
+        "updated_at": "2025-04-30T12:25:49.013924Z",
+        "inner_id": 5,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 12,
+        "annotations": [
+            {
+                "id": 15,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "dxsIGBE3TX",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-09-05T20:44:13.133968Z",
+                "updated_at": "2025-09-05T20:44:13.133994Z",
+                "draft_created_at": null,
+                "lead_time": 5.11,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "37c66b9e-ec7f-4175-9232-c974b6f1d35d",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 12,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "2f734539-PR6.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/2f734539-PR6.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-09-05T20:44:03.530889Z",
+        "updated_at": "2025-09-05T20:44:13.156848Z",
+        "inner_id": 6,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 13,
+        "annotations": [
+            {
+                "id": 16,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "wISMYyjXk5",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-09-05T20:44:16.475535Z",
+                "updated_at": "2025-09-05T20:44:16.475560Z",
+                "draft_created_at": null,
+                "lead_time": 3.2,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "e18ce7f0-289b-458c-8c17-d11e1df5df1d",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 13,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "051475a5-PR7.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/051475a5-PR7.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-09-05T20:44:03.531018Z",
+        "updated_at": "2025-09-05T20:44:16.496480Z",
+        "inner_id": 7,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    },
+    {
+        "id": 14,
+        "annotations": [
+            {
+                "id": 17,
+                "completed_by": 1,
+                "result": [
+                    {
+                        "value": {
+                            "choices": [
+                                "Pick and Roll"
+                            ]
+                        },
+                        "id": "vTGW0_E958",
+                        "from_name": "play_type",
+                        "to_name": "frame",
+                        "type": "choices",
+                        "origin": "manual"
+                    }
+                ],
+                "was_cancelled": false,
+                "ground_truth": false,
+                "created_at": "2025-09-05T20:44:18.995394Z",
+                "updated_at": "2025-09-05T20:44:18.995416Z",
+                "draft_created_at": null,
+                "lead_time": 2.354,
+                "prediction": {},
+                "result_count": 1,
+                "unique_id": "6b6582d3-75ce-47b0-908d-74c806810dea",
+                "import_id": null,
+                "last_action": null,
+                "bulk_created": false,
+                "task": 14,
+                "project": 2,
+                "updated_by": 1,
+                "parent_prediction": null,
+                "parent_annotation": null,
+                "last_created_by": null
+            }
+        ],
+        "file_upload": "34f5036d-PR8.mp4",
+        "drafts": [],
+        "predictions": [],
+        "data": {
+            "image": "/data/upload/2/34f5036d-PR8.mp4"
+        },
+        "meta": {},
+        "created_at": "2025-09-05T20:44:03.531096Z",
+        "updated_at": "2025-09-05T20:44:19.017564Z",
+        "inner_id": 8,
+        "total_annotations": 1,
+        "cancelled_annotations": 0,
+        "total_predictions": 0,
+        "comment_count": 0,
+        "unresolved_comment_count": 0,
+        "last_comment_updated_at": null,
+        "project": 2,
+        "updated_by": 1,
+        "comment_authors": []
+    }
+]

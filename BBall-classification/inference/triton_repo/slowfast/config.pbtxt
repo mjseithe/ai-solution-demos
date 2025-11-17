@@ -1,0 +1,11 @@
+name: "slowfast"
+backend: "pytorch"
+max_batch_size: 4
+input [
+  { name: "INPUT__0" data_type: TYPE_FP32 dims: [3, 8, 224, 224] },
+  { name: "INPUT__1" data_type: TYPE_FP32 dims: [3, 32, 224, 224] }
+]
+output [
+  { name: "OUTPUT__0" data_type: TYPE_FP32 dims: [2] }
+]
+instance_group [ { kind: KIND_GPU } ]

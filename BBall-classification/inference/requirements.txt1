@@ -1,0 +1,12 @@
+torch==2.3.1
+torchvision==0.18.1
+fastapi==0.115.0
+uvicorn==0.30.0
+numpy>=1.26
+Pillow>=10.3
+pytorchvideo==0.1.5
+fvcore==0.1.5.post20221221
+iopath==0.1.10
+opencv-python-headless==4.10.0.84
+click==8.2.1
+bentoml==1.1.11

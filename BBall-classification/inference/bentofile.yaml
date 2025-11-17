@@ -1,0 +1,20 @@
+service: "service:svc"
+
+include:
+  - "service.py"
+  - "triton_repo/slowfast/1/model.pt"
+
+python:
+   requirements_txt: ./requirements.txt
+ # packages:
+  #  - torch
+   # - torchvision
+    # - pillow
+   # - numpy
+  #  - bentoml
+
+docker:
+  base_image: "python:3.11-slim"
+  system_packages:
+    - ffmpeg
+
